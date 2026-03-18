@@ -6,16 +6,26 @@ public class User {
     private int age;
     private String email;
     private String mobNo;
+private String country;
+
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
+    }
 
     public User() {
     }
 
-    public User(int userId, String name, int age, String email, String mobNo) {
+    public User(int userId, String name, int age, String email, String mobNo,String country) {
         this.userId = userId;
         this.name = name;
         this.age = age;
         this.email = email;
         this.mobNo = mobNo;
+        this.country = country;
     }
 
     public int getUserId() {
